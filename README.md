@@ -34,7 +34,7 @@ Please include:
 
 This covers the code, hardware designs and content in my repositories, along with my sites at [isaacadjei.me](https://isaacadjei.me) (and all its subdomains) and [zacess.com](https://zacess.com).
 
-Vitafolio, PHAEMOS and MELOPHOS each have their own policy, so report issues in those projects there: [Vitafolio](https://github.com/zaccesss/vitafolio/blob/main/SECURITY.md), [PHAEMOS](https://github.com/phaemos/.github/blob/main/SECURITY.md) and [MELOPHOS](https://github.com/melophos/.github/blob/main/SECURITY.md).
+Vitafolio, PHAEMOS, MELOPHOS and Zacess each have their own policy. Report issues in those projects there: [Vitafolio](https://github.com/zaccesss/vitafolio/blob/main/SECURITY.md), [PHAEMOS](https://github.com/phaemos/.github/blob/main/SECURITY.md), [MELOPHOS](https://github.com/melophos/.github/blob/main/SECURITY.md) and [Zacess](https://github.com/zacesshq/.github/blob/main/SECURITY.md).
 
 ## Out of scope
 
